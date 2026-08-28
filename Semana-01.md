@@ -8,18 +8,32 @@ Además, se estableció que el trabajo se organizará semana a semana mediante d
 
 Finalmente, después de realizar las respectivas votaciones, los diseños ganadores para cada uno de los personajes fueron los siguientes
 
-Sombreron
+### Sombreron
+
+
 <img width="312" height="351" alt="image" src="https://github.com/user-attachments/assets/9f5cc167-c137-4186-94e8-90d4b7e1b6bd" />
 
-Borracho
+
+### Borracho
+
+
 <img width="175" height="329" alt="image" src="https://github.com/user-attachments/assets/495487dd-d8f0-41f2-928c-13415a006f48" />
 
-Tramposo
+
+### Tramposo
+
+
 <img width="188" height="341" alt="image" src="https://github.com/user-attachments/assets/a7b5e192-14eb-415f-84bc-fc36d8737a85" />
 
-Dama Cantada
+
+### Dama Cantada
+
+
 <img width="201" height="320" alt="image" src="https://github.com/user-attachments/assets/3599fad5-d519-443e-bb4b-8d0dfc581c58" />
 
-Peleador
+
+### Peleador
+
+
 <img width="184" height="332" alt="image" src="https://github.com/user-attachments/assets/38fdb07b-83c1-4527-b490-a0119e4e2434" />
 
