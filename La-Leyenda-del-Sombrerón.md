@@ -2,9 +2,6 @@
     <img height="331" alt="image" src="https://github.com/user-attachments/assets/8147d433-d183-4641-85b2-73642dc64aeb" />
 </p>
 
-<h1 align="center">La Leyenda del Sombrerón</h1>
-
-
 **Integrantes**
 
 * Diego Alejandro Ruiz Mendez
