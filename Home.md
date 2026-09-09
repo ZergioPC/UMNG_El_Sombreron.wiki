@@ -1,4 +1,19 @@
-# El Sombrerón: Proyecto de curso
+<p align="center">
+    <img height="331" alt="image" src="https://github.com/user-attachments/assets/8147d433-d183-4641-85b2-73642dc64aeb" />
+</p>
+
+<h1 align="center">La Leyenda del Sombrerón</h1>
+
+
+**Integrantes**
+
+* Diego Alejandro Ruiz Mendez
+* Luis Felipe Alarcon Sanabria
+* Luz Karime Bonilla Gonzalez
+* Melissa Mora Aponte
+* Sara Lucia Peña Lozano
+* Sergio Danilo Palacios Castillo
+
 
 > **Aplicaciones 3D.** Universidad Militar Nueva Granada
 
