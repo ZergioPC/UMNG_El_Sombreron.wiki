@@ -1,6 +1,5 @@
-### Autores
-Diego Ruiz - Luis Felipe Alarcon - Karime Bonilla - Melissa Mora - Sara Peña - Sergio Palacios
 
-***
+<img height="150" alt="image" src="https://github.com/user-attachments/assets/c938b5d9-6870-4fdd-9393-2aa4e405fabe" />
 
-Grupo 3 - Aplicaciones 3D - Ingeniería Multimedia - UMNG
+
+_**Aplicaciones 3D - Ingeniería Multimedia - UMNG**_
