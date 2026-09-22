@@ -1,6 +1,7 @@
 <p align="center">
-    <img height="331" alt="La Leyenda del Sombrerón Logo" src="https://github.com/user-attachments/assets/8147d433-d183-4641-85b2-73642dc64aeb" />
+    <img height="331" alt="La Leyenda del Sombrerón Logo" src="https://github.com/user-attachments/assets/2438096d-ade5-4803-a316-185e8ebb3ccd" />
 </p>
+
 
 **Integrantes**
 
