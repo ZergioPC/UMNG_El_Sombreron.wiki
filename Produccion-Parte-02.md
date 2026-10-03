@@ -18,3 +18,15 @@ En esta sección se registran las horas reales trabajadas por cada integrante du
 | — | Texturizado de tramposo | UI/UX | — | 2 h | — | $100.000 | Completado | Texturizado del tramposo |
 | — | Texturizado de peleador | UI/UX | — | 2 h | — | $100.000 | Completado | Texturizado del peleador |
 
+
+<img width="635" height="515" alt="image" src="https://github.com/user-attachments/assets/7bb738b0-e16d-464b-92b7-a9db5f217c5b" />
+
+
+<img width="639" height="442" alt="image" src="https://github.com/user-attachments/assets/42c4989b-72dd-48f1-b985-d3c42aafce11" />
+
+
+<img width="1579" height="725" alt="image" src="https://github.com/user-attachments/assets/71cffdaa-284e-4d34-ba31-7ad07b36c939" />
+
+
+<img width="1521" height="962" alt="image" src="https://github.com/user-attachments/assets/516df488-3049-4e7b-8750-55bc96b68f69" />
+
